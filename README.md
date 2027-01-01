@@ -2,7 +2,7 @@
 
 Can a team finish a software release by its deadline? This Streamlit app compares development and QA capacity with estimated effort, builds a daily schedule and shows which scope changes can bring the release back on time. The product manager makes the final decision.
 
-[Open the live release planner](https://release-planner-amitalfi.streamlit.app/)
+[Open the live release planner](https://ai-release-planner.streamlit.app/)
 
 ## Try the planning flow
 
