@@ -2,6 +2,8 @@
 
 Can a team finish a software release by its deadline? This Streamlit app compares development and QA capacity with estimated effort, builds a daily schedule and shows which scope changes can bring the release back on time. The product manager makes the final decision.
 
+[Open the live release planner](https://release-planner-amitalfi.streamlit.app/)
+
 ## Try the planning flow
 
 1. **Team & timeline** — enter dates, availability, vacations, time on other projects and a focus factor. The calendar accounts for Israeli working days and holidays.
@@ -38,5 +40,4 @@ Tests cover scheduling, input validation, scenarios, navigation and agent behavi
 
 ## Deployment
 
-Streamlit Community Cloud runs `app.py` from `main`. Publish tested changes through this repository. Use Git history to revert a release if needed.
-
+Streamlit Community Cloud runs `streamlit_app.py` from `main` for the public demo. That entry point runs the same `app.py` as the original deployment. Publish tested changes through this repository. Use Git history to revert a release if needed.
