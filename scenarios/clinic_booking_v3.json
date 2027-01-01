@@ -1,0 +1,105 @@
+{
+  "project": "Clinic booking system - version 3.0",
+  "start": "2027-03-07",
+  "end": "2027-05-07",
+  "focus_factor": 0.8,
+  "people": [
+    {
+      "name": "Dev 1",
+      "role": "dev",
+      "allocation": 1.0,
+      "vacation_days": 4
+    },
+    {
+      "name": "Dev 2",
+      "role": "dev",
+      "allocation": 1.0,
+      "vacation_days": 4
+    },
+    {
+      "name": "Dev 3",
+      "role": "dev",
+      "allocation": 1.0,
+      "vacation_days": 4
+    },
+    {
+      "name": "Dev 4",
+      "role": "dev",
+      "allocation": 1.0,
+      "vacation_days": 4
+    },
+    {
+      "name": "QA 1",
+      "role": "qa",
+      "allocation": 1.0,
+      "vacation_days": 4
+    },
+    {
+      "name": "QA 2",
+      "role": "qa",
+      "allocation": 1.0,
+      "vacation_days": 4
+    }
+  ],
+  "features": [
+    {
+      "name": "Online deposit payment",
+      "business_value": 9,
+      "streams": [
+        {
+          "name": "Server",
+          "dev_people": 2,
+          "dev_days": 15,
+          "qa_people": 2,
+          "qa_days": 10
+        },
+        {
+          "name": "App",
+          "dev_people": 2,
+          "dev_days": 7.5,
+          "qa_people": 2,
+          "qa_days": 10
+        }
+      ]
+    },
+    {
+      "name": "Automatic patient reminders",
+      "business_value": 8,
+      "streams": [
+        {
+          "name": "Server",
+          "dev_people": 2,
+          "dev_days": 10,
+          "qa_people": 1,
+          "qa_days": 10
+        }
+      ]
+    },
+    {
+      "name": "Doctor calendar drag and drop",
+      "business_value": 6,
+      "streams": [
+        {
+          "name": "App",
+          "dev_people": 3,
+          "dev_days": 12,
+          "qa_people": 2,
+          "qa_days": 12
+        }
+      ]
+    },
+    {
+      "name": "Monthly cancellations report",
+      "business_value": 3,
+      "streams": [
+        {
+          "name": "Server",
+          "dev_people": 1,
+          "dev_days": 6,
+          "qa_people": 1,
+          "qa_days": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "project": "Check: loan + vacation on the same days",
+  "start": "2027-01-03",
+  "end": "2027-01-14",
+  "focus_factor": 0.8,
+  "people": [
+    {
+      "name": "Dev A",
+      "role": "dev",
+      "allocation": 1.0,
+      "vacation_days": 0,
+      "vacation_dates": ["2027-01-04"],
+      "loans": [
+        {"project": "Other project", "start": "2027-01-03", "end": "2027-01-06", "share": 0.5}
+      ]
+    },
+    {
+      "name": "QA A",
+      "role": "qa",
+      "allocation": 1.0,
+      "vacation_days": 0
+    }
+  ],
+  "features": [
+    {
+      "name": "Small feature",
+      "business_value": 5,
+      "streams": [
+        {"name": "Server", "dev_people": 1, "dev_days": 4, "qa_people": 1, "qa_days": 2}
+      ]
+    }
+  ]
+}
